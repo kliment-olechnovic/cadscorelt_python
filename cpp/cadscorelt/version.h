@@ -8,7 +8,7 @@ namespace cadscorelt
 
 inline const std::string& version()
 {
-	static const std::string version_str="0.9.196";
+	static const std::string version_str="0.9.200";
 	return version_str;
 }
 
